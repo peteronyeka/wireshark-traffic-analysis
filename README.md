@@ -1,5 +1,9 @@
 # Wireshark Traffic Analysis: From Port Scan to Attempted Exploit
 
+![Wireshark](https://img.shields.io/badge/Wireshark-5.0.1-1679A7?style=flat&logo=wireshark&logoColor=white)
+![Focus](https://img.shields.io/badge/Focus-Network_Forensics-blue?style=flat)
+![CVE](https://img.shields.io/badge/CVE--2013--0156-Attempted_exploit-red?style=flat)
+
 **Author:** Peter Nnenyelike  
 **Tools:** Wireshark 5.0.1 on a Windows 10 virtual machine  
 **Data:** `new_ex.pcap`, a practice capture recorded on 3 December 2013  
@@ -284,3 +288,38 @@ This server showed no sign of using Rails. These actions address the weaknesses 
 - [Ruby on Rails security advisory](https://seclists.org/oss-sec/2013/q1/44)
 
 *The capture file is not included in this repository. This was a guided practice exercise, not a live incident.*
+
+## About the author
+
+**Peter Nnenyelike** · MSc Cybersecurity (in progress, on track for Distinction) · MSc Computer Science · BSc Computer Science
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-peterstech.net-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://peterstech.net)
+[![GitHub](https://img.shields.io/badge/GitHub-peteronyeka-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/peteronyeka)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Peter_Nnenyelike-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/peter-nnenyelike-4061361a8/)
+[![Email](https://img.shields.io/badge/Email-petersangel90%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:petersangel90@gmail.com)
+
+### Certifications
+
+**CompTIA**
+
+[![CompTIA CySA+](https://img.shields.io/badge/CompTIA-CySA%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/72b887a5-c982-4db0-a0ef-b8b1fc4d6b34)
+[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/6d7ed162-2771-4b3c-9045-5e52d06c084a)
+[![CompTIA Network+](https://img.shields.io/badge/CompTIA-Network%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/f4c164d8-d76d-4258-a602-8d4b49615e25)
+[![CompTIA A+](https://img.shields.io/badge/CompTIA-A%2B-C8202F?style=for-the-badge)](https://www.credly.com/badges/28e81fbd-8d5a-43a0-b270-9008906f215e)
+
+**CompTIA stackable certifications**
+
+[![CompTIA CSAP](https://img.shields.io/badge/CSAP-Security_Analytics_Professional-58595B?style=for-the-badge)](https://www.credly.com/badges/b7cec15b-e37f-4d3d-8a11-f171643cd1be)
+[![CompTIA CSIS](https://img.shields.io/badge/CSIS-Secure_Infrastructure_Specialist-58595B?style=for-the-badge)](https://www.credly.com/badges/19bfb906-5118-43f9-a079-0f573af7f70b)
+[![CompTIA CIOS](https://img.shields.io/badge/CIOS-IT_Operations_Specialist-58595B?style=for-the-badge)](https://www.credly.com/badges/f50c8f8a-e9f2-401a-807d-56f7c6ef1e92)
+
+**Google**
+
+[![Google Cybersecurity Professional Certificate](https://img.shields.io/badge/Google-Cybersecurity_Professional_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.credly.com/badges/631779fd-2787-42aa-a5d5-505cfe86977e)
+
+**Cisco Networking Academy**
+
+[![Cisco Introduction to Cybersecurity](https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/f28d4b78-66fb-4dda-9051-8826fe94e48b)
+[![Cisco Networking Devices and Initial Configuration](https://img.shields.io/badge/Cisco-Networking_Devices_and_Initial_Configuration-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/4eb4ef3c-4a59-4d22-b002-597666e4ab68)
+
+*Click any badge to verify it on Credly.*
